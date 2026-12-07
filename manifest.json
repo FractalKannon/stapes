@@ -1,0 +1,10 @@
+{
+	"id": "stapes",
+	"name": "Stapes",
+	"version": "1.0.0",
+	"minAppVersion": "1.5.0",
+	"description": "Track note-level and inline review-window expiration across engineering wikis and SOPs, surface stale API assumptions in a sidebar view, and guard clipboard copies from expired instructions.",
+	"author": "Sean Patrick Casey (FractalKannon)",
+	"authorUrl": "https://github.com/FractalKannon",
+	"isDesktopOnly": false
+}
